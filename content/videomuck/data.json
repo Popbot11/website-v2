@@ -1,0 +1,19 @@
+{
+    "title": "videomuck",
+    "dates": {
+        "2026-12-08": "published"
+    },
+    "categories": [
+        "video"
+    ],
+    "tags": [
+        "performance"
+    ],
+    "contributors": {
+        "Popbot": "primary creator"
+    },
+    "links": {
+        "youtube": "https://www.youtube.com/watch?v=FRpImgoCwqU",
+        "github": "https://github.com/Popbot11/videomuck"
+    }
+}

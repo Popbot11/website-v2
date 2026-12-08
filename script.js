@@ -17,7 +17,8 @@ const priorityTags = [
     "m4l",
     "paid",
     "samples",
-    "unfinished"
+    "unfinished",
+    "performance"
 ];
 
 // useful for clearing event listeners
