@@ -9,15 +9,14 @@
     ],
     "tags": [
         "album",
-        "collab",
-        "shitpost"
+        "collab"
     ],
     "contributors": {
-        "Popbot": "primary creator",
+        "Popbot": "staff",
         "john riddim": "featured artist, undiagnosed genius",
-        "Amfivolia": "primary creator",
-        "lukasipo": "primary creator",
-        "Clap": "wrote some of the description"
+        "Amfivolia": "resource",
+        "lukasipo": "managment",
+        "Clap": "writing consoltant"
     },
     "contents": [
         "genesis",
@@ -53,10 +52,11 @@
     ],
     "links": {
         "soundcloud": "https://soundcloud.com/bald1-791658435/sets/album-of-life",
-        "bandcamp": "https://bald1.bandcamp.com/album/album-of-life"
+        "bandcamp": "https://bald1.bandcamp.com/album/album-of-life",
+        "bald1.life": "https://bald1.life"
     },
     "media": {
-        "cover.png": "cover art photographed and edited by Amfivolia"
+        "cover.png": "cover artwork, photograph"
     },
     "audio": [
         "1 - genesis.mp3",
