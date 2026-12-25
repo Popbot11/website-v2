@@ -417,7 +417,7 @@ body {
 }
 
 #mousecoords {
-    position:fixed;  
+    /* position:fixed;   */
     z-index: 10000;      /* high quality code! */
     background-color: azure;
     float: right;
