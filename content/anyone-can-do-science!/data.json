@@ -1,0 +1,23 @@
+{
+    "title": "anyone can do science!",
+    "dates": {
+        "2026-12-31": "published"
+    },
+    "categories": [
+        "music"
+    ],
+    "tags": [
+        "single",
+        "science"
+    ],
+    "contributors": {
+        "Popbot": "primary creator"
+    },
+    "links": {
+        "soundcloud": "https://soundcloud.com/popbot1/anyone-can-do-science"
+    },
+    "media": {
+        "media/anyonecandoscience.png": "cover artwork i made using a contraption in the game Return of the Incredible Machine: Contraptions"
+    },
+    "audio": ["anyone can do science!.mp3"]
+}
